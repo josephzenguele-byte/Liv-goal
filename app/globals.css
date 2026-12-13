@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body { background: #F2F2F4; color: #000; font-family: Barlow, system-ui, sans-serif; }
+
+.logo .ball { transform-box: view-box; transform-origin: 185px 540px; animation: ball 20s cubic-bezier(.22,.8,.3,1) infinite both; }
+@keyframes ball { 0%, 0.0% { opacity: 0; transform: translateX(-260px) rotate(-360deg); } 6.0%, 98% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.logo .l1 { animation: l1 20s cubic-bezier(.22,.8,.3,1) infinite both; }
+@keyframes l1 { 0%, 4.0% { opacity: 0; transform: translateY(46px); } 6.5%, 98% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.logo .l2 { animation: l2 20s cubic-bezier(.22,.8,.3,1) infinite both; }
+@keyframes l2 { 0%, 4.6% { opacity: 0; transform: translateY(46px); } 7.1%, 98% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.logo .l3 { animation: l3 20s cubic-bezier(.22,.8,.3,1) infinite both; }
+@keyframes l3 { 0%, 5.2% { opacity: 0; transform: translateY(46px); } 7.7%, 98% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.logo .l4 { animation: l4 20s cubic-bezier(.22,.8,.3,1) infinite both; }
+@keyframes l4 { 0%, 5.8% { opacity: 0; transform: translateY(46px); } 8.3%, 98% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.logo .l5 { animation: l5 20s cubic-bezier(.22,.8,.3,1) infinite both; }
+@keyframes l5 { 0%, 6.4% { opacity: 0; transform: translateY(46px); } 8.9%, 98% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.logo .mini { transform-box: view-box; transform-origin: 819px 534px; animation: mini 20s cubic-bezier(.22,.8,.3,1) infinite both; }
+@keyframes mini { 0%, 7.2% { opacity: 0; transform: translateX(260px) rotate(540deg); } 11.8%, 98% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.logo .l6 { animation: l6 20s cubic-bezier(.22,.8,.3,1) infinite both; }
+@keyframes l6 { 0%, 10.5% { opacity: 0; transform: translateY(46px); } 12.8%, 98% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.logo .l7 { animation: l7 20s cubic-bezier(.22,.8,.3,1) infinite both; }
+@keyframes l7 { 0%, 11.1% { opacity: 0; transform: translateY(46px); } 13.4%, 98% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .logo g { animation: none !important; } }
